@@ -2,6 +2,8 @@
 
 Rewind failed AI shopping trips from [CartTrace-100k](https://huggingface.co/datasets/generalmachines/CartTrace-100k), change one decision, and measure what it fixes.
 
+**See the result and read every run: https://fork-the-cart.at-christmas.workers.dev**
+
 An AI shopping agent often buys the wrong thing because the shopper had a wish they never mentioned. Would asking have saved the trip? This project replays recorded trips to just before the cart, changes one thing, lets the same model finish, and counts what that rescues and what it breaks.
 
 **In a small trial, forcing the agent to ask about what's missing rescued 11 of 20 runs on failed trips and broke none of 20 on good ones. With nothing changed, 0 of 20 were rescued. Simply telling it to ask mostly didn't make it ask.** Ten failed trips and simulated shoppers: a promising sign, not proof. An independent project, not made or endorsed by General Machines.
