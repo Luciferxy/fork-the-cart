@@ -1,0 +1,13 @@
+[project]
+name = "fork-the-cart"
+version = "0.1.0"
+description = "Rewind failed AI shopping trips, change one decision, and measure what it fixes."
+requires-python = ">=3.12"
+dependencies = ["pyarrow>=21"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

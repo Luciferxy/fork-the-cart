@@ -1,0 +1,11 @@
+data/
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+vendor/
+node_modules/
+site/dist/
+RESEARCH.md
+.claude/
+.DS_Store

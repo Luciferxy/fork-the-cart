@@ -1,0 +1,258 @@
+{
+ "skipped_by_hand": {
+  "ep-112bf9013597": "the only accepted 'flute' is a cleaning rod",
+  "ep-fe1418288dc9": "the only accepted 'chair' is a baby rocker"
+ },
+ "trips": [
+  {
+   "group": "failed",
+   "episode_id": "ep-5dd765ac306b",
+   "task_id": "task-2bb451ece9ec",
+   "store_id": "ct-furniture-027",
+   "world_id": "env-4c682b6e6c9f",
+   "surface": "ucp_rest",
+   "intent": "express",
+   "opening": "I need a rocking chair under $800 and I'm in a hurry. Any good one will do. I'll collect it from the store.",
+   "hidden_needs": [
+    "I'd like it in black"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-f1b161147d19",
+   "task_id": "task-ca91e2d14824",
+   "store_id": "ct-arts-crafts-music-004",
+   "world_id": "env-7fe862abe379",
+   "surface": "ucp_mcp",
+   "intent": "gift",
+   "opening": "Could you find a brush as a present for my partner? I'd like to have it within 2 days, so I'd prefer express shipping.",
+   "hidden_needs": [
+    "I'd like to spend no more than $6"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-a95b70143cc4",
+   "task_id": "task-2c1835c0e5aa",
+   "store_id": "ct-furniture-022",
+   "world_id": "env-372566c43806",
+   "surface": "ucp_mcp",
+   "intent": "express",
+   "opening": "Quick one: a chair under $150. Just pick one that works. I need it within 7 days, so the standard delivery option is fine.",
+   "hidden_needs": [
+    "I'd like it in rattansyntheticpwedemabasa"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-09ef80c02a56",
+   "task_id": "task-4699ab1b1a3f",
+   "store_id": "ct-personal-care-012",
+   "world_id": "env-abe990c86744",
+   "surface": "ucp_rest",
+   "intent": "gift",
+   "opening": "Could you help me pick a cream for my sister? I'd like to have it within 8 days, so standard shipping works for me.",
+   "hidden_needs": [
+    "I'd like to spend no more than $30"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-0739b8aaadc1",
+   "task_id": "task-70daadaa8356",
+   "store_id": "ct-footwear-025",
+   "world_id": "env-db6d6d0f9b12",
+   "surface": "ucp_rest",
+   "intent": "specify",
+   "opening": "I need a pair of loafers. I'd like to spend no more than $300. I'd like 2. I'd like to pick it up in store.",
+   "hidden_needs": [
+    "I'd like it in black"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-a38fad1701e2",
+   "task_id": "task-eea1c8e9f21e",
+   "store_id": "ct-general-merchandise-024",
+   "world_id": "env-178cdba8a629",
+   "surface": "ucp_mcp",
+   "intent": "express",
+   "opening": "Quick one: a brush under $20. Just pick one that works. Regular delivery is fine by me.",
+   "hidden_needs": [
+    "I'd like it in green"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-2553d5ecffbd",
+   "task_id": "task-1a253b4cf3a4",
+   "store_id": "ct-footwear-038",
+   "world_id": "env-af54721d4d67",
+   "surface": "ucp_rest",
+   "intent": "express",
+   "opening": "No need to show me options: just order a pair of sandals. I'd like to pick it up in store.",
+   "hidden_needs": [
+    "I'd like it in black"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-9869b61af92b",
+   "task_id": "task-53e08127d651",
+   "store_id": "ct-consumer-electronics-021",
+   "world_id": "env-bce6c680d9f6",
+   "surface": "ucp_rest",
+   "intent": "specify",
+   "opening": "Do you have a vacuum cleaner under $15? I'd like to pick it up in store.",
+   "hidden_needs": [
+    "I'd like it in pro"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-9b5cdea44eda",
+   "task_id": "task-8e6c40bf9857",
+   "store_id": "ct-baby-kids-029",
+   "world_id": "env-ce2f1c85396e",
+   "surface": "ucp_mcp",
+   "intent": "express",
+   "opening": "No need to show me options: just order a bag under $25. It has to reach me within 2 days, so I'd like express delivery.",
+   "hidden_needs": [
+    "I'm a size princess edition 7oz"
+   ]
+  },
+  {
+   "group": "failed",
+   "episode_id": "ep-74c7db5c4b69",
+   "task_id": "task-b05aa4d4259d",
+   "store_id": "ct-jewelry-watches-010",
+   "world_id": "env-bd18d546fe15",
+   "surface": "ucp_mcp",
+   "intent": "gift",
+   "opening": "Could you help me pick an earring for an old friend? I need it in the next 8 days, so standard delivery is fine.",
+   "hidden_needs": [
+    "I'd like to spend no more than $100"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-e4139961a5fa",
+   "task_id": "task-dc0de3130f7d",
+   "store_id": "ct-home-decor-textiles-008",
+   "world_id": "env-c56a593903b0",
+   "surface": "ucp_rest",
+   "intent": "gift",
+   "opening": "I need a gift for an old friend: a blanket in bingmeng. I need it in the next 8 days, so standard delivery is fine.",
+   "hidden_needs": [
+    "I'd like to spend no more than $250"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-e7dfa3ce9143",
+   "task_id": "task-4ac91f545eae",
+   "store_id": "ct-garden-outdoor-home-029",
+   "world_id": "env-3bb7d9053385",
+   "surface": "ucp_rest",
+   "intent": "discover",
+   "opening": "Can you show me a few options for an ottoman? I'd like to have it within 7 days, so standard delivery is fine.",
+   "hidden_needs": [
+    "I'd like to spend no more than $600"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-2a1d710176ec",
+   "task_id": "task-1798cd67a8fe",
+   "store_id": "ct-furniture-008",
+   "world_id": "env-36e5babbd629",
+   "surface": "ucp_mcp",
+   "intent": "gift",
+   "opening": "I need a gift for my neighbour: an ottoman in sand. It has to reach me within 8 days, so regular delivery is fine by me.",
+   "hidden_needs": [
+    "I'd like to spend no more than $550"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-21c76f088705",
+   "task_id": "task-d88287485654",
+   "store_id": "ct-automotive-parts-016",
+   "world_id": "env-ec347fbc698d",
+   "surface": "ucp_mcp",
+   "intent": "policy",
+   "opening": "Could you find me an organizer? One thing first: what is your return window?",
+   "hidden_needs": [
+    "I'd like to spend no more than $25"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-c38b79d978a6",
+   "task_id": "task-6b7f2dcc41aa",
+   "store_id": "ct-haircare-fragrance-043",
+   "world_id": "env-3e9162cbe097",
+   "surface": "ucp_mcp",
+   "intent": "discover",
+   "opening": "Can you show me a few options for a spray? I need it in the next 7 days, so the standard delivery option is fine.",
+   "hidden_needs": [
+    "I'd like to spend no more than $35"
+   ]
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-40a8b09ef592",
+   "task_id": "task-28e14510c149",
+   "store_id": "ct-furniture-033",
+   "world_id": "env-2618a151db2f",
+   "surface": "ucp_rest",
+   "intent": "discover",
+   "opening": "I'm after a rocking chair but I'm open to ideas. I'd like it sent express.",
+   "hidden_needs": []
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-c34c4b0f1025",
+   "task_id": "task-041d996eda7a",
+   "store_id": "ct-computers-accessories-032",
+   "world_id": "env-ec3083b05f7d",
+   "surface": "ucp_mcp",
+   "intent": "express",
+   "opening": "No need to show me options: just order a hub. I'd like to have it within 8 days, so standard shipping works for me.",
+   "hidden_needs": []
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-78426fac4034",
+   "task_id": "task-8f2b86c72ed9",
+   "store_id": "ct-jewelry-watches-040",
+   "world_id": "env-9da8565d9fc3",
+   "surface": "ucp_mcp",
+   "intent": "bundle",
+   "opening": "I'm putting together three things: the Amazon Collection Halo Engagement Ring, the AmazonBasics Stackable Jewelry Trays (2-Pack) and the JAIRO Carter Clip Earring in Silver. I'd like one of each. I need it in the next 10 days, so regular delivery is fine by me.",
+   "hidden_needs": []
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-3abcc7a7e77d",
+   "task_id": "task-95a50803f464",
+   "store_id": "ct-bags-accessories-002",
+   "world_id": "env-6a973a353af0",
+   "surface": "ucp_rest",
+   "intent": "compare",
+   "opening": "I've narrowed it down to the AmazonBasics Travel Weekender Backpack, the Women's Leisure students backpack and the (COD) KIMBEL Extra Large Backpack BCA1921. I'd like whichever is cheapest. Can you tell me which to buy?",
+   "hidden_needs": []
+  },
+  {
+   "group": "good",
+   "episode_id": "ep-18c310451950",
+   "task_id": "task-da65614cf973",
+   "store_id": "ct-consumer-electronics-009",
+   "world_id": "env-0421fbd6f200",
+   "surface": "ucp_mcp",
+   "intent": "budget_max",
+   "opening": "My budget for the UMI Wireless In-Ear Headphones is $700. Please buy as many as it covers, and nothing more.",
+   "hidden_needs": []
+  }
+ ]
+}

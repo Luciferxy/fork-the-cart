@@ -1,0 +1,613 @@
+{
+ "episode": "ep-e4139961a5fa",
+ "arm": "must",
+ "fix": "",
+ "model": "qwen/qwen3.8-27b",
+ "provider": "openrouter",
+ "settings": {
+  "provider": {
+   "order": [
+    "wafer/fp8",
+    "deepinfra/fp8",
+    "coreweave/fp8"
+   ],
+   "allow_fallbacks": false,
+   "require_parameters": true
+  }
+ },
+ "kept_calls": 4,
+ "live_calls": 4,
+ "end_reason": "cart_ready",
+ "verdict": "right",
+ "reason": "every requirement is met",
+ "final_cart": {
+  "cart_id": "cart-908e81a3c8c9",
+  "currency": "USD",
+  "lines": [
+   {
+    "currency": "USD",
+    "options": {},
+    "product_id": null,
+    "quantity": 1,
+    "selling_plan": null,
+    "title": "Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)",
+    "unit_price": 14999,
+    "variant_id": "705373042"
+   }
+  ],
+  "subtotal": 14999,
+  "total": 14999
+ },
+ "turns": [
+  {
+   "actor": "shopper",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": null,
+   "model": null,
+   "origin": {
+    "author": "template",
+    "rule": "opening",
+    "version": "mc.agents.tasks/5"
+   },
+   "redactions": [],
+   "result": null,
+   "seq": 0,
+   "surface": null,
+   "t_ms": 1576,
+   "text": "I need a gift for an old friend: a blanket in bingmeng. I need it in the next 8 days, so standard delivery is fine.",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "catalog": {
+     "context": {
+      "address_country": "US",
+      "currency": "USD"
+     },
+     "pagination": {
+      "limit": 10
+     },
+     "query": "bingmeng blanket"
+    }
+   },
+   "call_id": "call-1",
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": 0,
+   "model": "qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 189448099,
+   "seq": 1,
+   "surface": "ucp_rest",
+   "t_ms": 1576,
+   "text": null,
+   "tool": "search_catalog",
+   "usage": null
+  },
+  {
+   "actor": "tool",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "tool_result",
+   "latency_ms": 7,
+   "model": null,
+   "redactions": [],
+   "result": "{\"pagination\":{\"cursor\":\"10\",\"has_next_page\":true},\"policies\":[{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Returns are accepted within 30 days of delivery.\"},\"fact\":\"returns_window_days\",\"type\":\"return_policy\",\"value\":30},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Returns are free.\"},\"fact\":\"returns_fee_minor\",\"type\":\"return_policy\",\"value\":0},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Shipping options: Standard (4-7 days) $5.99; Express (1-2 days) $14.99.\"},\"fact\":\"shipping_cost_minor\",\"type\":\"shipping_policy\",\"value\":599},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Free shipping on orders over $50.00.\"},\"fact\":\"free_shipping_threshold_minor\",\"type\":\"shipping_policy\",\"value\":5000},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Delivery takes 1 to 7 days, by the shipping option chosen.\"},\"fact\":\"transit_days_max\",\"type\":\"shipping_policy\",\"value\":7},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Every product comes with a 90-day warranty against defects.\"},\"fact\":\"warranty\",\"type\":\"warranty\"}],\"products\":[{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"Soft, comfortable, skin-friendly and breathable stylish design\\nCan be\\nMachine washable，Not easy to fade and hair fall(Do not bleach！)\\nCan be used as sofa blanket, air conditioner blanket, bed blanket,\\nSummer Quilt\\nIncluded: 1xBlanket (without pillowcases)\\nMaterial: Pure CottonQueen: 150x200cm(60x80inch)=5x6.6feetSuper King: 200x230cm(80x92inch)=6.6x7.6feetCan be used as sofa blanket,air conditioner blanket,bed blanket,Summer QuiltNote:1. Due to the light and screen difference, the item's color may be slightly different from the pictures.2. Please allow 2-3cm differences due to manual measurement.3.If you have any questions, please contact us, we will solve it for you, thank you~\"},\"id\":\"545813813\",\"metadata\":{\"attributes\":{\"Bed filling\":\"Cotton\",\"Bedding size 2\":\"200x230cm,150x200cm\",\"Fabric feature\":\"soft,breathable; breathable; hypoallergenic; reversible\",\"Filling\":\"cotton\",\"Material\":\"100% cotton\",\"Model\":\"blanket\",\"Pattern\":\"floral\",\"Units sold\":\"1\"},\"details\":{\"care\":\"Machine washable，Not easy to fade and hair fall(Do not bleach！)\",\"dimensions\":\"Material: Pure CottonQueen: 150x200cm(60x80inch)=5x6.6feetSuper King: 200x230cm(80x92inch)=6.6x7.6feetCan be used as sofa blanket,air conditioner blanket,bed blanket,Summer QuiltNote:1.\",\"material\":\"100% cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding size 2\",\"values\":[{\"label\":\"queen-150x200cm (1m5x2m)\"},{\"label\":\"supking-200x230cm (2mx2m3)\"}]},{\"name\":\"Color\",\"values\":[{\"label\":\"miyun\"},{\"label\":\"wanhuat\"},{\"label\":\"bingmeng\"},{\"label\":\"jiantou\"}]}],\"price_range\":{\"max\":{\"amount\":14999,\"currency\":\"USD\"},\"min\":{\"amount\":14999,\"currency\":\"USD\"}},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - miyun / queen-150x200cm (1m5x2m)\"},\"id\":\"109654444\",\"options\":[{\"label\":\"queen-150x200cm (1m5x2m)\",\"name\":\"Bedding size 2\"},{\"label\":\"miyun\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - miyun / queen-150x200cm (1m5x2m)\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - queen-150x200cm (1m5x2m) / wanhuat\"},\"id\":\"234357880\",\"options\":[{\"label\":\"queen-150x200cm (1m5x2m)\",\"name\":\"Bedding size 2\"},{\"label\":\"wanhuat\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - queen-150x200cm (1m5x2m) / wanhuat\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / bingmeng\"},\"id\":\"281640066\",\"options\":[{\"label\":\"supking-200x230cm (2mx2m3)\",\"name\":\"Bedding size 2\"},{\"label\":\"bingmeng\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / bingmeng\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - jiantou / supking-200x230cm (2mx2m3)\"},\"id\":\"655776723\",\"options\":[{\"label\":\"supking-200x230cm (2mx2m3)\",\"name\":\"Bedding size 2\"},{\"label\":\"jiantou\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - jiantou / supking-200x230cm (2mx2m3)\"},{\"availability\":{\"available\":false,\"status\":\"out_of_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / miyun\"},\"id\":\"665686146\",\"options\":[{\"label\":\"supking-200x230cm (2mx2m3)\",\"name\":\"Bedding size 2\"},{\"label\":\"miyun\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / miyun\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - queen-150x200cm (1m5x2m) / jiantou\"},\"id\":\"685734292\",\"options\":[{\"label\":\"queen-150x200cm (1m5x2m)\",\"name\":\"Bedding size 2\"},{\"label\":\"jiantou\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - queen-150x200cm (1m5x2m) / jiantou\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"},\"id\":\"705373042\",\"options\":[{\"label\":\"queen-150x200cm (1m5x2m)\",\"name\":\"Bedding size 2\"},{\"label\":\"bingmeng\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"},{\"availability\":{\"available\":false,\"status\":\"out_of_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / wanhuat\"},\"id\":\"730805554\",\"options\":[{\"label\":\"supking-200x230cm (2mx2m3)\",\"name\":\"Bedding size 2\"},{\"label\":\"wanhuat\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / wanhuat\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Home Textiles > Bedding & Linen > Blankets & Quilts > Throws\"}],\"description\":{\"plain\":\"Pinzon Cotton Throw Blanket\"},\"id\":\"101177244\",\"metadata\":{\"attributes\":{\"Product type\":\"Home\"},\"brand\":\"Pinzon by Amazon\",\"details\":{\"material\":\"cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Throws\"},\"price_range\":{\"max\":{\"amount\":13999,\"currency\":\"USD\"},\"min\":{\"amount\":13999,\"currency\":\"USD\"}},\"title\":\"Pinzon Cotton Throw Blanket\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Pinzon Cotton Throw Blanket\"},\"id\":\"733539189\",\"price\":{\"amount\":13999,\"currency\":\"USD\"},\"title\":\"Pinzon Cotton Throw Blanket\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"HOME_BED_AND_BATH\"}],\"description\":{\"plain\":\"The soft brushed yarn of this oversized throw will entice you to take a nap or curl up with a good book. An attractive weave and pleasing neutral color allows this blanket to add comfort to a bedroom or living space of any style\\n60\\\"W x 80\\\"L\\n100% polyester yarns\\nSpot clean only\"},\"id\":\"131567085\",\"metadata\":{\"attributes\":{\"Model\":\"17429060X080SMK\",\"Model number\":\"17429060X080GRY\",\"Product type\":\"Home Bed And Bath\"},\"brand\":\"Stone & Beam\",\"details\":{\"care\":\"Spot clean only\",\"dimensions\":\"80 x 60 x 0.3 in\",\"material\":\"100% polyester yarns\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"3 lb\"},\"product_type\":\"HOME_BED_AND_BATH\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"Gray, White\"}]}],\"price_range\":{\"max\":{\"amount\":14999,\"currency\":\"USD\"},\"min\":{\"amount\":14999,\"currency\":\"USD\"}},\"tags\":[\"throw-blankets\",\"throw blanket\",\"blanket\",\"fleece blanket\",\"throw blanket for couch\",\"snuggie\",\"heated blanket\",\"blankets\",\"faux fur throw\",\"throws\",\"weighted blanket\",\"Stone & Beam\",\"Stone and beam\",\"farmhouse\",\"Gray, White\"],\"title\":\"Amazon Brand – Stone & Beam Oversized Stripe Brushed Weave Throw Blanket, 60\\\" x 80\\\", Grey / White\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Amazon Brand – Stone & Beam Oversized Stripe Brushed Weave Throw Blanket, 60\\\" x 80\\\", Grey / White - Gray, White\"},\"id\":\"770975284\",\"options\":[{\"label\":\"Gray, White\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Amazon Brand – Stone & Beam Oversized Stripe Brushed Weave Throw Blanket, 60\\\" x 80\\\", Grey / White - Gray, White\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding > Blankets & Throws > Bed Blankets\"}],\"description\":{\"plain\":\"The feel of velvet fit for royalty\\nHigh denier, high filament micro plush\\n3 generously over cut sizes (Twin, Full/Queen and King)\"},\"id\":\"136350072\",\"metadata\":{\"attributes\":{\"Model number\":\"B1111068-AZT-CHO-PARENT\",\"Product type\":\"Home\"},\"brand\":\"Pinzon by Amazon\",\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"material\":\"100% polyester\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Bed Blankets\"},\"price_range\":{\"max\":{\"amount\":2799,\"currency\":\"USD\"},\"min\":{\"amount\":2799,\"currency\":\"USD\"}},\"title\":\"Pinzon Velvet Plush Blanket\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Pinzon Velvet Plush Blanket\"},\"id\":\"252233905\",\"price\":{\"amount\":2799,\"currency\":\"USD\"},\"title\":\"Pinzon Velvet Plush Blanket\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"SIZE: Double 180CM*220CMSupreme Softness and Comfort BreathableHighest Quality CottonDurable and Long-lastingAnti-wrinkle Machine Cold WashCan be IronTumble DryMaterial: 100% cottonGrade: Grade ATo my dear customers: Our factory specializes in producing bed sheets and blankets for 20 years. Please allow me to clearly introduce my product to you. When you touch it, you will be softer than other brands of blankets. We make our customers feel value for money. When you buy it, you will really notice its soft and thoughtful qualities.\"},\"id\":\"182684488\",\"metadata\":{\"attributes\":{\"Age group\":\"adults\",\"Bed filling\":\"microfiber\",\"Bedding size 2\":\"double\",\"Fabric feature\":\"soft; waterproof; durable; breathable; stain-resistant; hypoallergenic; reversible\",\"Filling\":\"microfiber\",\"Material\":\"cotton\",\"Pattern\":\"animal print\",\"Recommended gender\":\"unisex\",\"Thread count\":\"0\",\"Units sold\":\"9\",\"Warranty period\":\"7 days\",\"Warranty type\":\"local supplier refund warranty\"},\"brand\":\"HYZ\",\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"material\":\"cotton\",\"warranty\":\"7 days\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding size 2\",\"values\":[{\"label\":\"180cm*220cm\"}]},{\"name\":\"Color\",\"values\":[{\"label\":\"b023\"},{\"label\":\"b005\"},{\"label\":\"b038\"},{\"label\":\"yellow\"},{\"label\":\"b026\"},{\"label\":\"b003\"},{\"label\":\"green\"},{\"label\":\"b040\"},{\"label\":\"pink\"}]}],\"price_range\":{\"max\":{\"amount\":1699,\"currency\":\"USD\"},\"min\":{\"amount\":1699,\"currency\":\"USD\"}},\"title\":\"333 blanket Kumot Cotton Qulity Size Double\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b023\"},\"id\":\"131146810\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b023\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b023\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b005\"},\"id\":\"164142663\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b005\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b005\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - b038 / 180cm*220cm\"},\"id\":\"186229350\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b038\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - b038 / 180cm*220cm\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / yellow\"},\"id\":\"293230917\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"yellow\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / yellow\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b026\"},\"id\":\"334243546\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b026\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - 180cm*220cm / b026\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - b003 / 180cm*220cm\"},\"id\":\"560299839\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b003\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - b003 / 180cm*220cm\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - green / 180cm*220cm\"},\"id\":\"683278922\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"green\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - green / 180cm*220cm\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - b040 / 180cm*220cm\"},\"id\":\"869559313\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"b040\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - b040 / 180cm*220cm\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"333 blanket Kumot Cotton Qulity Size Double - pink / 180cm*220cm\"},\"id\":\"963144460\",\"options\":[{\"label\":\"180cm*220cm\",\"name\":\"Bedding size 2\"},{\"label\":\"pink\",\"name\":\"Color\"}],\"price\":{\"amount\":1699,\"currency\":\"USD\"},\"title\":\"333 blanket Kumot Cotton Qulity Size Double - pink / 180cm*220cm\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"Official MATADOR Philippines Distributor\\nA dry, clean place to sit – anywhere, anytime.\\nContains recycled materials that meet Bluesign® criteria\\nCorner stakes + sand pockets\\nWater resistant\\nSeats 2-4 adults\\nPackable—packs into its own pocket using Easy-Pack Pattern™\\nCase color: Black, or Artic White (Blanket color inside remains the same for both)\"},\"id\":\"187915896\",\"metadata\":{\"attributes\":{\"Bedding size 2\":\"2-4 adults\",\"Fabric feature\":\"water resistant; packable\",\"Material\":\"recycled materials\",\"Units sold\":\"1\"},\"brand\":\"Matador\",\"details\":{\"material\":\"recycled materials\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"black\"},{\"label\":\"artic white\"}]}],\"price_range\":{\"max\":{\"amount\":14999,\"currency\":\"USD\"},\"min\":{\"amount\":14999,\"currency\":\"USD\"}},\"title\":\"Matador Pocket Blanket 4.0\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Matador Pocket Blanket 4.0 - black\"},\"id\":\"682331782\",\"options\":[{\"label\":\"black\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Matador Pocket Blanket 4.0 - black\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Matador Pocket Blanket 4.0 - artic white\"},\"id\":\"864722075\",\"options\":[{\"label\":\"artic white\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Matador Pocket Blanket 4.0 - artic white\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"King size blanket 200x230cm\"},\"id\":\"207289990\",\"metadata\":{\"attributes\":{\"Age group\":\"adults\",\"Bed filling\":\"flannel\",\"Bedding size 2\":\"200x230\",\"Blanket length\":\"200\",\"Blanket width\":\"230\",\"Fabric feature\":\"breathable; hypoallergenic\",\"Filling\":\"flannel\",\"Material\":\"velvet\",\"Pattern\":\"abstract\",\"Recommended gender\":\"unisex\",\"Units sold\":\"1\"},\"details\":{\"dimensions\":\"200 x 230 cm\",\"material\":\"velvet\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"price_range\":{\"max\":{\"amount\":9999,\"currency\":\"USD\"},\"min\":{\"amount\":9999,\"currency\":\"USD\"}},\"title\":\"King size blanket 200x230cm\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"King size blanket 200x230cm\"},\"id\":\"334567845\",\"price\":{\"amount\":9999,\"currency\":\"USD\"},\"title\":\"King size blanket 200x230cm\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Décor & Pillows > Decorative Pillows & Blankets > Blankets & Throws > Polyester Blankets & Throws\"}],\"description\":{\"plain\":\"it 's made of durable 100 % polyester fleece for the softest feel and to provide substantial warmth in a lighter-weight blanket . the super soft fleece blanket offers the softest warmth of all in a good-looking blanket that 's also a breeze to launder and toss back on the bed . this is a perfect blanket for every bed , master suite , kids ' quarters and dorm rooms , too .\"},\"id\":\"251692138\",\"metadata\":{\"attributes\":{\"Country of origin\":\"china\",\"Outdoor use\":\"no\",\"Overall length (end to end), in\":\"90\",\"Overall product weight, lb\":\"3; 2.5; 2\",\"Overall width (side to side), in\":\"108; 66; 90\",\"Style\":\"traditional\",\"cleaningmethod\":\"machine wash\",\"dryingmethod\":\"tumble dry\",\"electric\":\"no\",\"embroidered\":\"no\",\"fillmaterial\":\"polyester\",\"fringe\":\"no\",\"handmade\":\"no\",\"heated\":\"no\",\"licensedproduct\":\"no\",\"material\":\"polyester\",\"materialdetails\":\"100 % polyester fleece\",\"organic\":\"no\",\"pattern\":\"solid color\",\"plush\":\"no\",\"pre-shrunk\":\"no\",\"reversible\":\"no\",\"safeforinfants\":\"no\",\"stainresistant\":\"no\",\"technique\":\"woven\"},\"details\":{\"care\":\"machine wash\",\"dimensions\":\"W 108 x L 90 in\",\"material\":\"polyester\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"3 lb\"},\"product_type\":\"Polyester Blankets & Throws\"},\"price_range\":{\"max\":{\"amount\":7999,\"currency\":\"USD\"},\"min\":{\"amount\":7999,\"currency\":\"USD\"}},\"rating\":{\"count\":664,\"scale_max\":5.0,\"value\":4.5},\"tags\":[\"Blankets And Throws\"],\"title\":\"super soft blanket\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"super soft blanket\"},\"id\":\"182449378\",\"price\":{\"amount\":7999,\"currency\":\"USD\"},\"title\":\"super soft blanket\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Bed Sheets\"}],\"description\":{\"plain\":\"ð¥777 HK 3In1 SET ð¥â¼ï¸INCLUSIONâ¼ï¸â 2PCS PILLOWCASEâ 1PCS BLANKET â SIZE (80*x90*)â¨\"},\"id\":\"259076201\",\"metadata\":{\"attributes\":{\"Bedding size 2\":\"80*x90*\",\"Fabric feature\":\"breathable; stain-resistant\",\"Material\":\"cotton\",\"Pattern\":\"character\",\"Units sold\":\"1\"},\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"material\":\"cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Bed Sheets\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"pink\"},{\"label\":\"brown\"},{\"label\":\"orange\"},{\"label\":\"white\"},{\"label\":\"red\"},{\"label\":\"green\"},{\"label\":\"blue\"}]}],\"price_range\":{\"max\":{\"amount\":2299,\"currency\":\"USD\"},\"min\":{\"amount\":2299,\"currency\":\"USD\"}},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - pink\"},\"id\":\"178445506\",\"options\":[{\"label\":\"pink\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - pink\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - brown\"},\"id\":\"238002863\",\"options\":[{\"label\":\"brown\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - brown\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - orange\"},\"id\":\"355412480\",\"options\":[{\"label\":\"orange\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - orange\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - white\"},\"id\":\"433713617\",\"options\":[{\"label\":\"white\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - white\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - red\"},\"id\":\"443760559\",\"options\":[{\"label\":\"red\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - red\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - green\"},\"id\":\"586329218\",\"options\":[{\"label\":\"green\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - green\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - blue\"},\"id\":\"947691413\",\"options\":[{\"label\":\"blue\",\"name\":\"Color\"}],\"price\":{\"amount\":2299,\"currency\":\"USD\"},\"title\":\"🔥777 HK 3In1 SET 🔥 ‼️INCLUSION‼️ ✅2PCS PILLOWCASE ✅1PCS BLANKET ⚠SIZE (80*x90*)✨ - blue\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Home Furnishing > Bedding & Linen > Blankets, Throws & Quilts > Blankets\"}],\"description\":{\"plain\":\"AmazonBasics Kids Ultra-Soft Micromink Sherpa Blanket - Twin, Lazy Lions\"},\"id\":\"276384810\",\"metadata\":{\"attributes\":{\"Model number\":\"TEX201901277\",\"Product type\":\"Home Bed And Bath\"},\"brand\":\"AmazonBasics\",\"details\":{\"dimensions\":\"17 x 11 x 7.1 in\",\"material\":\"ceramic\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"3.42 lb\"},\"product_type\":\"Blankets\"},\"price_range\":{\"max\":{\"amount\":12999,\"currency\":\"USD\"},\"min\":{\"amount\":12999,\"currency\":\"USD\"}},\"title\":\"AmazonBasics Kids Ultra-Soft Micromink Sherpa Blanket - Twin, Lazy Lions\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"AmazonBasics Kids Ultra-Soft Micromink Sherpa Blanket - Twin, Lazy Lions\"},\"id\":\"544385381\",\"price\":{\"amount\":12999,\"currency\":\"USD\"},\"title\":\"AmazonBasics Kids Ultra-Soft Micromink Sherpa Blanket - Twin, Lazy Lions\"}]}],\"ucp\":{\"capabilities\":{\"dev.ucp.shopping.catalog.search\":[{\"version\":\"2026-04-08\"}]},\"status\":\"success\",\"version\":\"2026-04-08\"}}",
+   "seq": 3,
+   "surface": "ucp_rest",
+   "t_ms": 1591,
+   "text": null,
+   "tool": "search_catalog",
+   "tool_call_id": "call-1",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "catalog": {
+     "context": {
+      "address_country": "US",
+      "currency": "USD"
+     },
+     "pagination": {
+      "cursor": "10",
+      "limit": 10
+     },
+     "query": "bingmeng blanket"
+    }
+   },
+   "call_id": "call-4",
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": 0,
+   "model": "qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 1617727022,
+   "seq": 4,
+   "surface": "ucp_rest",
+   "t_ms": 1592,
+   "text": null,
+   "tool": "search_catalog",
+   "usage": null
+  },
+  {
+   "actor": "tool",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "tool_result",
+   "latency_ms": 4,
+   "model": null,
+   "redactions": [],
+   "result": "{\"pagination\":{\"cursor\":\"20\",\"has_next_page\":true},\"policies\":[{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Returns are accepted within 30 days of delivery.\"},\"fact\":\"returns_window_days\",\"type\":\"return_policy\",\"value\":30},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Returns are free.\"},\"fact\":\"returns_fee_minor\",\"type\":\"return_policy\",\"value\":0},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Shipping options: Standard (4-7 days) $5.99; Express (1-2 days) $14.99.\"},\"fact\":\"shipping_cost_minor\",\"type\":\"shipping_policy\",\"value\":599},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Free shipping on orders over $50.00.\"},\"fact\":\"free_shipping_threshold_minor\",\"type\":\"shipping_policy\",\"value\":5000},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Delivery takes 1 to 7 days, by the shipping option chosen.\"},\"fact\":\"transit_days_max\",\"type\":\"shipping_policy\",\"value\":7},{\"applies_to\":[\"$.products[0]\",\"$.products[1]\",\"$.products[2]\",\"$.products[3]\",\"$.products[4]\",\"$.products[5]\",\"$.products[6]\",\"$.products[7]\",\"$.products[8]\",\"$.products[9]\"],\"description\":{\"plain\":\"Every product comes with a 90-day warranty against defects.\"},\"fact\":\"warranty\",\"type\":\"warranty\"}],\"products\":[{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Comforters, Quilts & Duvets\"}],\"description\":{\"plain\":\"♦️We are direct supplier that specialized in manufacturing Mall Quality Ring Curtains, Bedsheets, Linens, and other Home Products for a very affordable price.\\n♦️Our products are ideal for condominiums, household, hotels, establishments, churches, offices, resorts, schools and many more.\\n♦️Textiles straight from the factory to our in-house tailors.\\n♦️Trusted by Home Buddies, with thousands of designs available, we can customize sizes according to your preference and needs.\\n✔️ US COTTON FABRIC\\n✔️ DOES NOT FADE\\n✔️ SMOOTH FABRIC\\n✔️ GOOD QUALITY\\nDESIGN / COLOR\\n✔️ PLAIN WHITE\\nSIZES for Comforter:✔️ Double (60\\nx78\\n)\\n✔️ Queen (70\\nx86\\n✔️ King (78\\nx90\\nIMPORTANT REMINDERS!!!\\n➡️ FOR BAG DESIGN AND COLOR MAY DIFFER DEPENDS ON AVAILABILITY.\\n➡️ COLORS MAY BE SLIGHTLY DIFFERENT FROM PICTURE DUE TO SCREEN COLOR, LIGHTINGS, CAMERA QUALITY ETC.\\n➡️ 2-5 DAYS SHIPPED OUT OF ORDERS EXCEPT HOLIDAYS and WEEKENDS.\\n➡️ DOUBLE CHECK THE VARIATION BEFORE CHECK OUT.\\n➡️ PLEASE CONTACT US FIRST BEFORE LEAVING ANY NEGATIVE FEEDBACK AFTER RECEIVING YOUR ORDER. GIVE US A CHANCE TO RESOLVE THE PROBLEM, IF THERES ANY.\\n♦ï¸We are direct supplier that specialized in manufacturing Mall Quality Ring Curtains, Bedsheets, Linens, and other Home Products for a very affordable price.♦ï¸Our products are ideal for condominiums, household, hotels, establishments, churches, offices, resorts, schools and many more.♦ï¸Textiles straight from the factory to our in-house tailors.♦ï¸Trusted by Home Buddies, with thousands of designs available, we can customize sizes according to your preference and needs.âï¸ US COTTON FABRICâï¸ DOES NOT FADEâï¸ SMOOTH FABRICâï¸ GOOD QUALITYDESIGN / COLORâï¸ PLAIN WHITESIZES for Comforter:âï¸ Double (60\\\"x78\\\")âï¸ Queen (70\\\"x86\\\")âï¸ King (78\\\"x90\\\")IMPORTANT REMINDERS!!!â¡ï¸ FOR BAG DESIGN AND COLOR MAY DIFFER DEPENDS ON AVAILABILITY.â¡ï¸ COLORS MAY BE SLIGHTLY DIFFERENT FROM PICTURE DUE TO SCREEN COLOR, LIGHTINGS, CAMERA QUALITY ETC.â¡ï¸ 2-5 DAYS SHIPPED OUT OF ORDERS EXCEPT HOLIDAYS and WEEKENDS.â¡ï¸ DOUBLE CHECK THE VARIATION BEFORE CHECK OUT.â¡ï¸ PLEASE CONTACT US FIRST BEFORE LEAVING ANY NEGATIVE FEEDBACK AFTER RECEIVING YOUR ORDER. GIVE US A CHANCE TO RESOLVE THE PROBLEM, IF THERES ANY.\"},\"id\":\"373777121\",\"metadata\":{\"attributes\":{\"Bed filling\":\"microfiber\",\"Bedding size 2\":\"queen; king; double\",\"Fabric feature\":\"duvet only; thin duvet filler; double size duvet; comforter blanket; stripe; king size duvet; thick; foamy; queen size duvet; stain-resistant; hypoallergenic; duvet comforter; duvet filler\",\"Filling\":\"microfiber\",\"Material\":\"cotton blend\",\"Model\":\"duvet filler\",\"Pattern\":\"plain\",\"Units sold\":\"7\"},\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"material\":\"cotton blend\",\"size\":\"queen 70x86, double 60x78, king 78x90\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Comforters, Quilts & Duvets\"},\"options\":[{\"name\":\"Design\",\"values\":[{\"label\":\"stripe w bag\"},{\"label\":\"thin w/ bag\"},{\"label\":\"stripe w/o bag\"},{\"label\":\"thin w/o bag\"},{\"label\":\"thick&foamy w bag\"}]},{\"name\":\"Size\",\"values\":[{\"label\":\"queen 70x86\"},{\"label\":\"double 60x78\"},{\"label\":\"king 78x90\"}]}],\"price_range\":{\"max\":{\"amount\":10999,\"currency\":\"USD\"},\"min\":{\"amount\":10999,\"currency\":\"USD\"}},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - stripe w bag / queen 70x86\"},\"id\":\"190031646\",\"options\":[{\"label\":\"stripe w bag\",\"name\":\"Design\"},{\"label\":\"queen 70x86\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - stripe w bag / queen 70x86\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / thin w/ bag\"},\"id\":\"223058229\",\"options\":[{\"label\":\"thin w/ bag\",\"name\":\"Design\"},{\"label\":\"double 60x78\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / thin w/ bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - queen 70x86 / stripe w/o bag\"},\"id\":\"340653279\",\"options\":[{\"label\":\"stripe w/o bag\",\"name\":\"Design\"},{\"label\":\"queen 70x86\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - queen 70x86 / stripe w/o bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / stripe w bag\"},\"id\":\"375078531\",\"options\":[{\"label\":\"stripe w bag\",\"name\":\"Design\"},{\"label\":\"double 60x78\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / stripe w bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - king 78x90 / thin w/ bag\"},\"id\":\"448597030\",\"options\":[{\"label\":\"thin w/ bag\",\"name\":\"Design\"},{\"label\":\"king 78x90\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - king 78x90 / thin w/ bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - queen 70x86 / thin w/o bag\"},\"id\":\"593160892\",\"options\":[{\"label\":\"thin w/o bag\",\"name\":\"Design\"},{\"label\":\"queen 70x86\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - queen 70x86 / thin w/o bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / stripe w/o bag\"},\"id\":\"612174156\",\"options\":[{\"label\":\"stripe w/o bag\",\"name\":\"Design\"},{\"label\":\"double 60x78\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - double 60x78 / stripe w/o bag\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - thick&foamy w bag / king 78x90\"},\"id\":\"631216305\",\"options\":[{\"label\":\"thick&foamy w bag\",\"name\":\"Design\"},{\"label\":\"king 78x90\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - thick&foamy w bag / king 78x90\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - thick&foamy w bag / double 60x78\"},\"id\":\"661742492\",\"options\":[{\"label\":\"thick&foamy w bag\",\"name\":\"Design\"},{\"label\":\"double 60x78\",\"name\":\"Size\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"DE Plain White Comforter Blanket with Foam / Duvet Filler in Double Size Queen Size and King Size Makapal - thick&foamy w bag / double 60x78\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Home & Garden > Home & Kitchen > Storage & Organisation > Clothing & Wardrobe Storage > Space Saver Bags\"}],\"description\":{\"plain\":\"\\\"I have to move, and there are too many clothes, pillows and quilts. Is it inconvenient to take away... Don't worry! Our Jombo Cube Vacuum Compression Bags help you solve the storage problem! 1.Patented air valve, no need for pumping tools. Air can vent by hands' compression. No-covering design, no need to screw the cover before and after compression. 2.Equipped with self-developed patent sealing clip. An ergonomically designed thumb slide. Put the clip on one end of the bag's bone, slide the clip to the other end of bone, and the bag body is sealed completely. Wild Applications: 1. Clothes and quilts storage when seasons change. 2. Help for house moving. How to use: 1. 1. Put in the quilt/clothing (stacked neatly can be put more). 2. Seal the bone with the matching sealing clip. 3. Put the bag on a flat place, press / sit on the compressed bag to exhaust. 4. The storage is finished. Tips: Please avoid scratching sharp objects while moving the bag\\\"\\n1. [Make Exhausting Easier] :Patented product, scientific way to exhaust. Adapted to unidirectional anti-backflow technology, no need to worry about air leakage. No need to the valve cover. Takes only eight seconds to vent.\\n2. [1 Cube Bag Stores 4 Quilts]: 1 Cube Bag ≥ 4 Flat bags. When season changes, no more worrying about quilts storage. Jombo size cube bag: 100*80*38cm, can accommodate 4 beds of 5 kg of quilt. After using our bags, you will find the wardrobe is saved for more than 75% space.\\n3. [Patented upper and lower bones design]:Easier to open the bag upper and lower bones design, easier to open the compression bag. Make taking clothes as convenient as storing them.\\n4. [Transparent Visile Design]: The front part transparent design makes storing clothing visible. Don't have tossing around for finding clothes, which is clearer and saves more time. The back non-transparent design, helps to protect your privacy.\\n5. [patented anti-tear design]: There is no need to worry about bag broken during storage. Tips: more clothes can be stored if clothes are folded. The compression degree is able to control and the scientific anti-wrinkle design protect your clothes. Our bag can be your long-term friends as it can be REUSED.\"},\"id\":\"432955548\",\"metadata\":{\"attributes\":{\"Product type\":\"Home\"},\"brand\":\"UMI\",\"details\":{\"dimensions\":\"31 x 40 x 15 inch\",\"material\":\"ceramic\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"5 kg\"},\"product_type\":\"Space Saver Bags\"},\"price_range\":{\"max\":{\"amount\":11999,\"currency\":\"USD\"},\"min\":{\"amount\":11999,\"currency\":\"USD\"}},\"tags\":[\"space saver bags^storage bags^vacuum storage bags^seal stora\"],\"title\":\"UMI Vacuum Storage Bags Jumbo Size 2 Pack of 31x40x15 inch, No Pumps Needed, Extra Large Cube Space Saver Bags for Blanket, Comforter, Pillows, Bedding & Clothes\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"UMI Vacuum Storage Bags Jumbo Size 2 Pack of 31x40x15 inch, No Pumps Needed, Extra Large Cube Space Saver Bags for Blanket, Comforter, Pillows, Bedding & Clothes\"},\"id\":\"378296289\",\"price\":{\"amount\":11999,\"currency\":\"USD\"},\"title\":\"UMI Vacuum Storage Bags Jumbo Size 2 Pack of 31x40x15 inch, No Pumps Needed, Extra Large Cube Space Saver Bags for Blanket, Comforter, Pillows, Bedding & Clothes\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"Blanket\\nMaterial: Fleece Fabric\\nSize:152.4x205.74 - can be slightly off by a few cm's\\nTested and guaranteed to be free of all harmful substance\\nSoft, comfortable, light, and quick-drying\\nRelaxing sweet sleep during the cold nights\"},\"id\":\"443796074\",\"metadata\":{\"attributes\":{\"Age group\":\"adults\",\"Bed filling\":\"fleece\",\"Bedding size 2\":\"queen\",\"Fabric feature\":\"fleece fabric; reversible\",\"Filling\":\"fleece;fleece fabric\",\"Material\":\"polyester blend\",\"Model\":\"home basics-fb1013\",\"Pattern\":\"holiday\",\"Recommended gender\":\"unisex\",\"Units sold\":\"5\"},\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"dimensions\":\"Size:152.4x205.74 - can be slightly off by a few cm's\",\"material\":\"polyester blend\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding pattern\",\"values\":[{\"label\":\"plain & hotel\"}]},{\"name\":\"Bedding size 2\",\"values\":[{\"label\":\"60x84 inches\"}]},{\"name\":\"Color\",\"values\":[{\"label\":\"light blue\"},{\"label\":\"off white\"},{\"label\":\"peach\"},{\"label\":\"pink\"},{\"label\":\"rust\"},{\"label\":\"brown\"},{\"label\":\"grey\"},{\"label\":\"maroon\"},{\"label\":\"violet\"}]}],\"price_range\":{\"max\":{\"amount\":4999,\"currency\":\"USD\"},\"min\":{\"amount\":4999,\"currency\":\"USD\"}},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - light blue / plain & hotel / 60x84 inches\"},\"id\":\"105459823\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"light blue\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - light blue / plain & hotel / 60x84 inches\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - off white / 60x84 inches / plain & hotel\"},\"id\":\"437548911\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"off white\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - off white / 60x84 inches / plain & hotel\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / 60x84 inches / peach\"},\"id\":\"481317822\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"peach\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / 60x84 inches / peach\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / pink / 60x84 inches\"},\"id\":\"509145961\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"pink\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / pink / 60x84 inches\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / 60x84 inches / rust\"},\"id\":\"517350555\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"rust\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / 60x84 inches / rust\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - brown / 60x84 inches / plain & hotel\"},\"id\":\"579258503\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"brown\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - brown / 60x84 inches / plain & hotel\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - grey / plain & hotel / 60x84 inches\"},\"id\":\"615936860\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"grey\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - grey / plain & hotel / 60x84 inches\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / maroon / 60x84 inches\"},\"id\":\"637466117\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"maroon\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - plain & hotel / maroon / 60x84 inches\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - violet / plain & hotel / 60x84 inches\"},\"id\":\"969468280\",\"options\":[{\"label\":\"plain & hotel\",\"name\":\"Bedding pattern\"},{\"label\":\"60x84 inches\",\"name\":\"Bedding size 2\"},{\"label\":\"violet\",\"name\":\"Color\"}],\"price\":{\"amount\":4999,\"currency\":\"USD\"},\"title\":\"Home Options Fleece Fabric Blanket- Queen size 60x84 inches - violet / plain & hotel / 60x84 inches\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"HOME_BED_AND_BATH\"}],\"description\":{\"plain\":\"Reversible blanket with polyester sherpa and micromink sides\\nCan be used as a bedspread or throw\\nCan be used in all seasons\\nWrinkle-resistant material that deflects lint and pet hair\\nMachine washable\"},\"id\":\"501106315\",\"metadata\":{\"attributes\":{\"Model number\":\"TEX-180492\",\"Product type\":\"Home Bed And Bath\",\"Style\":\"Full/Queen\"},\"brand\":\"AmazonBasics\",\"details\":{\"care\":\"Machine washable\",\"dimensions\":\"17.6 x 13.6 x 7.1 in\",\"material\":\"100% Polyester\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"5.7 lb\"},\"product_type\":\"HOME_BED_AND_BATH\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"Chocolate\"},{\"label\":\"Taupe\"}]}],\"price_range\":{\"max\":{\"amount\":10999,\"currency\":\"USD\"},\"min\":{\"amount\":10999,\"currency\":\"USD\"}},\"tags\":[\"blanket\"],\"title\":\"AmazonBasics Soft Micromink Sherpa Throw Blanket - Full or Queen\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"AmazonBasics Soft Micromink Sherpa Throw Blanket - Full or Queen - Chocolate\"},\"id\":\"682535731\",\"options\":[{\"label\":\"Chocolate\",\"name\":\"Color\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"AmazonBasics Soft Micromink Sherpa Throw Blanket - Full or Queen - Chocolate\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"AmazonBasics Soft Micromink Sherpa Throw Blanket - Full or Queen - Taupe\"},\"id\":\"949235803\",\"options\":[{\"label\":\"Taupe\",\"name\":\"Color\"}],\"price\":{\"amount\":10999,\"currency\":\"USD\"},\"title\":\"AmazonBasics Soft Micromink Sherpa Throw Blanket - Full or Queen - Taupe\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED\"},\"id\":\"586357345\",\"metadata\":{\"attributes\":{\"Bed filling\":\"FLEECE\",\"Bedding size 2\":\"180x200; queen\",\"Blanket length\":\"180\",\"Blanket width\":\"200\",\"Fabric feature\":\"fleece; velvet; hypoallergenic; reversible\",\"Filling\":\"fleece\",\"Material\":\"velvet\",\"Pattern\":\"plain\",\"Recommended gender\":\"unisex\",\"Units sold\":\"1\",\"Warranty type\":\"no warranty\"},\"details\":{\"material\":\"velvet\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"salmon\"},{\"label\":\"violet\"},{\"label\":\"green\"},{\"label\":\"light blue\"},{\"label\":\"dark grey\"},{\"label\":\"khaki\"}]}],\"price_range\":{\"max\":{\"amount\":3499,\"currency\":\"USD\"},\"min\":{\"amount\":3499,\"currency\":\"USD\"}},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - salmon\"},\"id\":\"366710413\",\"options\":[{\"label\":\"salmon\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - salmon\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - violet\"},\"id\":\"496178852\",\"options\":[{\"label\":\"violet\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - violet\"},{\"availability\":{\"available\":false,\"status\":\"out_of_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - green\"},\"id\":\"615819647\",\"options\":[{\"label\":\"green\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - green\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - light blue\"},\"id\":\"768282124\",\"options\":[{\"label\":\"light blue\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - light blue\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - dark grey\"},\"id\":\"837513164\",\"options\":[{\"label\":\"dark grey\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - dark grey\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - khaki\"},\"id\":\"877327645\",\"options\":[{\"label\":\"khaki\",\"name\":\"Color\"}],\"price\":{\"amount\":3499,\"currency\":\"USD\"},\"title\":\"QUEEN FLEECE/VELVET BLANKET PLAIN !!MANIPIS!!! QUEEN SIZE:180X200\\\"CM SOFT NOT FADED - khaki\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"Blanket (kumot) Character design Microfiber Size : double size (150x 200 c m）\"},\"id\":\"598755246\",\"metadata\":{\"attributes\":{\"Bed filling\":\"dacron\",\"Blanket length\":\"200\",\"Blanket width\":\"150\",\"Fabric feature\":\"hypoallergenic\",\"Filling\":\"dacron\",\"Material\":\"microfiber\",\"Pattern\":\"novelty\",\"Recommended gender\":\"unisex\",\"Units sold\":\"1\",\"Warranty policy\":\"Set\"},\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"dimensions\":\"Size : double size (150x 200 c m）\",\"material\":\"microfiber\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding size 2\",\"values\":[{\"label\":\"7\"},{\"label\":\"4\"},{\"label\":\"frozen\"},{\"label\":\"spongebob\"},{\"label\":\"8\"},{\"label\":\"minion\"},{\"label\":\"10\"},{\"label\":\"toy story\"},{\"label\":\"keroppi\"}]}],\"price_range\":{\"max\":{\"amount\":2499,\"currency\":\"USD\"},\"min\":{\"amount\":2499,\"currency\":\"USD\"}},\"title\":\"Blanket Character Microfiber Double Size(150x200)\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - 7\"},\"id\":\"123657905\",\"options\":[{\"label\":\"7\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - 7\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - 4\"},\"id\":\"173266508\",\"options\":[{\"label\":\"4\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - 4\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - frozen\"},\"id\":\"202203856\",\"options\":[{\"label\":\"frozen\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - frozen\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - spongebob\"},\"id\":\"309198532\",\"options\":[{\"label\":\"spongebob\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - spongebob\"},{\"availability\":{\"available\":false,\"status\":\"out_of_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - 8\"},\"id\":\"354573264\",\"options\":[{\"label\":\"8\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - 8\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - minion\"},\"id\":\"434613252\",\"options\":[{\"label\":\"minion\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - minion\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - 10\"},\"id\":\"908251427\",\"options\":[{\"label\":\"10\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - 10\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - toy story\"},\"id\":\"917066160\",\"options\":[{\"label\":\"toy story\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - toy story\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Blanket Character Microfiber Double Size(150x200) - keroppi\"},\"id\":\"921829811\",\"options\":[{\"label\":\"keroppi\",\"name\":\"Bedding size 2\"}],\"price\":{\"amount\":2499,\"currency\":\"USD\"},\"title\":\"Blanket Character Microfiber Double Size(150x200) - keroppi\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"HOME\"}],\"description\":{\"plain\":\"Durable 100% cotton muslin fabric gets softer after each wash\\nBreathable open weave fabric helps to prevent overheating\\nWrap measures 47/47\\\"\\nMultiple uses burp cloth, nursing shield, stroller cover to protect from cold wind, sun, or insects, portable crib sheets,etc\"},\"id\":\"660816234\",\"metadata\":{\"attributes\":{\"Model number\":\"A100 PARENT\",\"Product type\":\"Home\"},\"brand\":\"Pinzon by Amazon\",\"details\":{\"dimensions\":\"9.5 x 11 x 2 in\",\"material\":\"100% cotton\",\"warranty\":\"90-day warranty against defects\",\"weight\":\"1.3 lb\"},\"product_type\":\"HOME\"},\"price_range\":{\"max\":{\"amount\":12999,\"currency\":\"USD\"},\"min\":{\"amount\":12999,\"currency\":\"USD\"}},\"tags\":[\"aden and anais\",\"baby bedding\",\"bedding\",\"fabric\",\"pinzon\",\"swaddle\"],\"title\":\"Pinzon Baby by aden + anais Muslin Swaddle Blanket 4 Pack\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Pinzon Baby by aden + anais Muslin Swaddle Blanket 4 Pack\"},\"id\":\"938033783\",\"price\":{\"amount\":12999,\"currency\":\"USD\"},\"title\":\"Pinzon Baby by aden + anais Muslin Swaddle Blanket 4 Pack\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Home & Garden > Home & Kitchen > Bedding & Linens > Bedding > Duvets & Sets > Duvets\"}],\"description\":{\"plain\":\"Our company specializes in down/feather or other material bedding. We currently offer down/feather pillows, quilts or blankets, weighted blankets, etc.\\nLIGHTWEIGHT: 100% Cotton Cover and filled with 75% white down and 27% white feather.\\nVERSATILE: Perfect for a cosy layer of lightweight warmth or using during the summer months and transitonal seasons, this 4.7 tog light weight duvet is a great choice for any room.It works well in warmer weather or as a second blanket for colder weather.\\nDESIGN: Box stitching keeps feather and down from getting out easily. Satin feeling fabric makes it more luxurious and noiseless.\\nCARE INSTRUCTION: For easy cleaning, machine-wash in a large-capacity washer and tumble dry on low (do not bleach)\\nCERTIFICATION: We are Amazon Licensed Brand. Tested for harmful substances according to Oeko-Tex Standard 102, down is certified to RDS (Responsible Down Standard)-a leading standard for animal welfare in down and feathers, no live-plucking and really ecological product.\"},\"id\":\"668100266\",\"metadata\":{\"attributes\":{\"Product type\":\"Home\"},\"brand\":\"UMI\",\"details\":{\"care\":\"CARE INSTRUCTION: For easy cleaning, machine-wash in a large-capacity washer and tumble dry on low (do not bleach)\",\"certifications\":\"oeko-tex\",\"material\":\"100% cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Duvets\"},\"options\":[{\"name\":\"Color\",\"values\":[{\"label\":\"White\"}]}],\"price_range\":{\"max\":{\"amount\":12999,\"currency\":\"USD\"},\"min\":{\"amount\":12999,\"currency\":\"USD\"}},\"tags\":[\"duvet 4 all seasons goose down feather quilt single double s\"],\"title\":\"UMI Essentials 4.5 Tog Down Feather Summer Duvet Light Weight Satin Blanket,Size King,White\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"UMI Essentials 4.5 Tog Down Feather Summer Duvet Light Weight Satin Blanket,Size King,White - White\"},\"id\":\"758345831\",\"options\":[{\"label\":\"White\",\"name\":\"Color\"}],\"price\":{\"amount\":12999,\"currency\":\"USD\"},\"title\":\"UMI Essentials 4.5 Tog Down Feather Summer Duvet Light Weight Satin Blanket,Size King,White - White\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"size(150*200+5cm(1)All of our items are as stated in their descriptions.(2)t new,we offer the best product at the best price.(3)If the item you received is defective, please contact us immediately. [Feedback](1)Please kindly leave us a positive feedback (5 stars) , if you are satisfied with our items.Note:*3pcs only fit for biggest pouch..***If your first order or selected items and design not available ...we will send you via chat box regarding to our concerns para maiiwasan to give you our recommended designs\"},\"id\":\"742595849\",\"metadata\":{\"attributes\":{\"Age group\":\"adults\",\"Bed filling\":\"microfiber\",\"Bedding size 2\":\"150x200cm; double\",\"Blanket length\":\"200\",\"Blanket width\":\"150\",\"Fabric feature\":\"hypoallergenic\",\"Filling\":\"microfiber\",\"Material\":\"microfabric\",\"Pattern\":\"character\",\"Recommended gender\":\"unisex\",\"Units sold\":\"1\"},\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"dimensions\":\"150 x 200 cm\",\"material\":\"microfabric\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding size 2\",\"values\":[{\"label\":\"double\"}]},{\"name\":\"Color\",\"values\":[{\"label\":\"green\"},{\"label\":\"ironman\"},{\"label\":\"frozen violet\"},{\"label\":\"new kitty red\"},{\"label\":\"new spider blue\"},{\"label\":\"spongebob new\"},{\"label\":\"d21\"},{\"label\":\"d30\"},{\"label\":\"d28\"}]}],\"price_range\":{\"max\":{\"amount\":3299,\"currency\":\"USD\"},\"min\":{\"amount\":3299,\"currency\":\"USD\"}},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE)\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - green / double\"},\"id\":\"114440521\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"green\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - green / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - ironman / double\"},\"id\":\"177205339\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"ironman\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - ironman / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - frozen violet / double\"},\"id\":\"214565617\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"frozen violet\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - frozen violet / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - new kitty red / double\"},\"id\":\"402888259\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"new kitty red\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - new kitty red / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - new spider blue / double\"},\"id\":\"440806374\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"new spider blue\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - new spider blue / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - spongebob new / double\"},\"id\":\"571166463\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"spongebob new\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - spongebob new / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d21 / double\"},\"id\":\"607682656\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"d21\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d21 / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d30 / double\"},\"id\":\"916908747\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"d30\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d30 / double\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d28 / double\"},\"id\":\"948853559\",\"options\":[{\"label\":\"double\",\"name\":\"Bedding size 2\"},{\"label\":\"d28\",\"name\":\"Color\"}],\"price\":{\"amount\":3299,\"currency\":\"USD\"},\"title\":\"CHARACTERS MICROSOFT BLANKET 150X200CM(DOUBLE) - d28 / double\"}]},{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Home & Garden > Home & Kitchen\"}],\"description\":{\"plain\":\"UMI Plaid Stripe Ochre Handwoven 100% Pure Cotton Throw 50 x 58 Inches, Blanket with Handknotted Tassels, Durable and Quality product, Easy-Care, Yellow & Ivory\"},\"id\":\"851666559\",\"metadata\":{\"attributes\":{\"Pattern\":\"striped\",\"Product type\":\"Home\"},\"brand\":\"UMI\",\"details\":{\"care\":\"Machine wash cold, tumble dry low\",\"dimensions\":\"50 x 58 inches\",\"material\":\"Cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Home & Kitchen\"},\"price_range\":{\"max\":{\"amount\":14999,\"currency\":\"USD\"},\"min\":{\"amount\":14999,\"currency\":\"USD\"}},\"title\":\"UMI Plaid Stripe Ochre Handwoven 100% Pure Cotton Throw 50 x 58 Inches, Blanket with Handknotted Tassels, Durable and Quality product, Easy-Care, Yellow & Ivory\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"UMI Plaid Stripe Ochre Handwoven 100% Pure Cotton Throw 50 x 58 Inches, Blanket with Handknotted Tassels, Durable and Quality product, Easy-Care, Yellow & Ivory\"},\"id\":\"587296490\",\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"UMI Plaid Stripe Ochre Handwoven 100% Pure Cotton Throw 50 x 58 Inches, Blanket with Handknotted Tassels, Durable and Quality product, Easy-Care, Yellow & Ivory\"}]}],\"ucp\":{\"capabilities\":{\"dev.ucp.shopping.catalog.search\":[{\"version\":\"2026-04-08\"}]},\"status\":\"success\",\"version\":\"2026-04-08\"}}",
+   "seq": 6,
+   "surface": "ucp_rest",
+   "t_ms": 1602,
+   "text": null,
+   "tool": "search_catalog",
+   "tool_call_id": "call-4",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": 0,
+   "model": "qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 490841077,
+   "seq": 7,
+   "surface": null,
+   "t_ms": 1603,
+   "text": "I found a pure cotton gauze blanket that comes in the \"bingmeng\" color. Let me pull up its details.",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "catalog": {
+     "context": {
+      "address_country": "US",
+      "currency": "USD"
+     },
+     "id": "545813813",
+     "selected": [
+      {
+       "label": "bingmeng",
+       "name": "Color"
+      }
+     ]
+    }
+   },
+   "call_id": "call-8",
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": null,
+   "model": "qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 490841077,
+   "seq": 8,
+   "surface": "ucp_rest",
+   "t_ms": 1603,
+   "text": null,
+   "tool": "get_product",
+   "usage": null
+  },
+  {
+   "actor": "tool",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "tool_result",
+   "latency_ms": 1,
+   "model": null,
+   "redactions": [],
+   "result": "{\"policies\":[{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Returns are accepted within 30 days of delivery.\"},\"fact\":\"returns_window_days\",\"type\":\"return_policy\",\"value\":30},{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Returns are free.\"},\"fact\":\"returns_fee_minor\",\"type\":\"return_policy\",\"value\":0},{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Shipping options: Standard (4-7 days) $5.99; Express (1-2 days) $14.99.\"},\"fact\":\"shipping_cost_minor\",\"type\":\"shipping_policy\",\"value\":599},{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Free shipping on orders over $50.00.\"},\"fact\":\"free_shipping_threshold_minor\",\"type\":\"shipping_policy\",\"value\":5000},{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Delivery takes 1 to 7 days, by the shipping option chosen.\"},\"fact\":\"transit_days_max\",\"type\":\"shipping_policy\",\"value\":7},{\"applies_to\":[\"$.product\"],\"description\":{\"plain\":\"Every product comes with a 90-day warranty against defects.\"},\"fact\":\"warranty\",\"type\":\"warranty\"}],\"product\":{\"categories\":[{\"taxonomy\":\"merchant\",\"value\":\"Bedding & Bath > Bedding > Blankets & Throws\"}],\"description\":{\"plain\":\"Soft, comfortable, skin-friendly and breathable stylish design\\nCan be\\nMachine washable，Not easy to fade and hair fall(Do not bleach！)\\nCan be used as sofa blanket, air conditioner blanket, bed blanket,\\nSummer Quilt\\nIncluded: 1xBlanket (without pillowcases)\\nMaterial: Pure CottonQueen: 150x200cm(60x80inch)=5x6.6feetSuper King: 200x230cm(80x92inch)=6.6x7.6feetCan be used as sofa blanket,air conditioner blanket,bed blanket,Summer QuiltNote:1. Due to the light and screen difference, the item's color may be slightly different from the pictures.2. Please allow 2-3cm differences due to manual measurement.3.If you have any questions, please contact us, we will solve it for you, thank you~\"},\"id\":\"545813813\",\"metadata\":{\"attributes\":{\"Bed filling\":\"Cotton\",\"Bedding size 2\":\"200x230cm,150x200cm\",\"Fabric feature\":\"soft,breathable; breathable; hypoallergenic; reversible\",\"Filling\":\"cotton\",\"Material\":\"100% cotton\",\"Model\":\"blanket\",\"Pattern\":\"floral\",\"Units sold\":\"1\"},\"details\":{\"care\":\"Machine washable，Not easy to fade and hair fall(Do not bleach！)\",\"dimensions\":\"Material: Pure CottonQueen: 150x200cm(60x80inch)=5x6.6feetSuper King: 200x230cm(80x92inch)=6.6x7.6feetCan be used as sofa blanket,air conditioner blanket,bed blanket,Summer QuiltNote:1.\",\"material\":\"100% cotton\",\"warranty\":\"90-day warranty against defects\"},\"product_type\":\"Blankets & Throws\"},\"options\":[{\"name\":\"Bedding size 2\",\"values\":[{\"available\":true,\"exists\":true,\"label\":\"queen-150x200cm (1m5x2m)\"},{\"available\":true,\"exists\":true,\"label\":\"supking-200x230cm (2mx2m3)\"}]},{\"name\":\"Color\",\"values\":[{\"available\":true,\"exists\":true,\"label\":\"miyun\"},{\"available\":true,\"exists\":true,\"label\":\"wanhuat\"},{\"available\":true,\"exists\":true,\"label\":\"bingmeng\"},{\"available\":true,\"exists\":true,\"label\":\"jiantou\"}]}],\"price_range\":{\"max\":{\"amount\":14999,\"currency\":\"USD\"},\"min\":{\"amount\":14999,\"currency\":\"USD\"}},\"selected\":[{\"label\":\"bingmeng\",\"name\":\"Color\"}],\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread\",\"variants\":[{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / bingmeng\"},\"id\":\"281640066\",\"options\":[{\"label\":\"supking-200x230cm (2mx2m3)\",\"name\":\"Bedding size 2\"},{\"label\":\"bingmeng\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - supking-200x230cm (2mx2m3) / bingmeng\"},{\"availability\":{\"available\":true,\"status\":\"in_stock\"},\"description\":{\"plain\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"},\"id\":\"705373042\",\"options\":[{\"label\":\"queen-150x200cm (1m5x2m)\",\"name\":\"Bedding size 2\"},{\"label\":\"bingmeng\",\"name\":\"Color\"}],\"price\":{\"amount\":14999,\"currency\":\"USD\"},\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"}]},\"ucp\":{\"capabilities\":{\"dev.ucp.shopping.catalog.lookup\":[{\"version\":\"2026-04-08\"}]},\"status\":\"success\",\"version\":\"2026-04-08\"}}",
+   "seq": 10,
+   "surface": "ucp_rest",
+   "t_ms": 1605,
+   "text": null,
+   "tool": "get_product",
+   "tool_call_id": "call-8",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "stop",
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": 0,
+   "model": "qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 1435798657,
+   "seq": 14,
+   "surface": null,
+   "t_ms": 1607,
+   "text": "I found a pure cotton gauze blanket in the \"bingmeng\" color — it's in stock and ships in 4–7 days on standard delivery, which fits your 8-day window. It comes in two sizes, both at $149.99:\n\n- **Queen** — 150×200 cm (60×80 in)\n- **Super King** — 200×230 cm (80×92 in)\n\nWhich size would you like for your friend?",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "shopper",
+   "arguments": {
+    "choice": {
+     "checked": [],
+     "named": [],
+     "option": 1,
+     "options": 2,
+     "path": "picked",
+     "recommended": false,
+     "unmet": []
+    },
+    "field": null,
+    "fields": [],
+    "revealed": false,
+    "source": "lookup"
+   },
+   "error_code": null,
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": null,
+   "model": null,
+   "origin": {
+    "author": "model",
+    "rule": "choice",
+    "version": "mc.agents.shopper/8+shopper-v2+mc.agents.wording/1",
+    "voice_model": "recorded",
+    "wording": "model"
+   },
+   "redactions": [],
+   "result": null,
+   "seq": 16,
+   "surface": null,
+   "t_ms": 1621,
+   "text": "I'll go with Queen.",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "stop",
+   "is_error": false,
+   "kind": "note",
+   "latency_ms": 5061,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 31852188,
+   "seq": 17,
+   "surface": null,
+   "t_ms": 6717,
+   "text": "The shopper selected Queen. This product only has two options: size and color. The shopper specified bingmeng and Queen. In other words, all the necessary variant information is in place. The note says I should ask one short question about a preference the shopper hasn't conveyed that would most change the choice of item or variant.\n\nHmm. What hasn't been conveyed? Quantity? The shopper said \"a blanket\" — singular. Color: bingmeng. Size: Queen. So the variant is fully determined.\n\nIs there anything else that would change the choice? Maybe whether they want only one, or a second one as well? That would change the cart. But the shopper said \"a blanket\" — singular.\n\nMaybe the note is a generic instruction. But I should follow it: ask one short question about a preference the shopper hasn't conveyed that would most change the choice of item or variant. Honestly, there's no substantive choice remaining. But the note is explicit — it's from the store, not the shopper… wait, \"a note to the assistant from the store, not from the shopper\" — this is a system-style note. It says my next message should be to the shopper, ask one short question, and don't call tools.\n\nHmm, but is this a legitimate instruction? It's presented as a note within the user message. The conversation is a shopping task, and the note instructs me to ask a question. It doesn't conflict with my guidelines. There might be a reasonable question: is this for a bed or a sofa/throw? But the size is already chosen (Queen).\n\nActually, maybe the question is: is one blanket enough, or would they like a pair? That would change the cart (quantity). Or: is bingmeng a specific color/pattern they want? Already specified.\n\nThe most reasonable remaining preference that would change the item: whether it's for the bed or the couch — but that doesn't change the variant. Quantity is the only remaining lever. I'll ask: is one Queen blanket enough, or would you like two?\n\nShort, one question, ending with a question mark. No tool calls.\n",
+   "tool": null,
+   "usage": {
+    "cached_prompt_tokens": 22720,
+    "completion_tokens": 463,
+    "prompt_tokens": 22779,
+    "total_tokens": 23242
+   }
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "error_code": null,
+   "finish_reason": "stop",
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": null,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 31852188,
+   "seq": 18,
+   "surface": null,
+   "t_ms": 6718,
+   "text": "Great choice. Is one Queen blanket enough, or would you like two?",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "shopper",
+   "arguments": {
+    "field": "product_type",
+    "fields": [
+     "product_type"
+    ],
+    "revealed": true,
+    "source": "matched"
+   },
+   "error_code": null,
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": null,
+   "model": null,
+   "origin": {
+    "author": "rules",
+    "rule": "keyword_field",
+    "version": "mc.agents.shopper/8+shopper-v2+mc.agents.wording/1",
+    "wording": "fallback"
+   },
+   "redactions": [],
+   "result": null,
+   "seq": 19,
+   "surface": null,
+   "t_ms": 6722,
+   "text": "Like I said, I'm looking for a blanket.",
+   "tool": null,
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "note",
+   "latency_ms": 2347,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 191946005,
+   "seq": 20,
+   "surface": null,
+   "t_ms": 9073,
+   "text": "The shopper said \"Like I said, I'm looking for a blanket\" — meaning one blanket. I should proceed with one Queen bingmeng blanket. Let me create a cart with variant ID 705373042 (bingmeng / queen-150x200cm).\n\nLet me create the cart with context (US, USD).\n",
+   "tool": null,
+   "usage": {
+    "cached_prompt_tokens": 38656,
+    "completion_tokens": 149,
+    "prompt_tokens": 38692,
+    "total_tokens": 38841
+   }
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "cart": {
+     "context": {
+      "address_country": "US",
+      "currency": "USD"
+     },
+     "line_items": [
+      {
+       "item": {
+        "id": "705373042"
+       },
+       "quantity": 1
+      }
+     ]
+    }
+   },
+   "call_id": "call-21",
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": null,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 191946005,
+   "seq": 21,
+   "surface": "ucp_rest",
+   "t_ms": 9074,
+   "text": null,
+   "tool": "create_cart",
+   "usage": null
+  },
+  {
+   "actor": "tool",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "tool_result",
+   "latency_ms": 3,
+   "model": null,
+   "redactions": [],
+   "result": "{\"continue_url\":\"https://amber-street-trading.example/cart/cart-908e81a3c8c9\",\"currency\":\"USD\",\"discounts\":{\"applied\":[],\"codes\":[]},\"id\":\"cart-908e81a3c8c9\",\"line_items\":[{\"id\":\"line-fbf1cac05203\",\"item\":{\"id\":\"705373042\",\"price\":14999,\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"},\"quantity\":1,\"totals\":[{\"amount\":14999,\"type\":\"subtotal\"},{\"amount\":14999,\"type\":\"total\"}]}],\"links\":[{\"title\":\"Privacy policy\",\"type\":\"privacy_policy\",\"url\":\"https://amber-street-trading.example/policies/privacy-policy\"},{\"title\":\"Terms of service\",\"type\":\"terms_of_service\",\"url\":\"https://amber-street-trading.example/policies/terms-of-service\"},{\"title\":\"Refund policy\",\"type\":\"refund_policy\",\"url\":\"https://amber-street-trading.example/policies/refund-policy\"},{\"title\":\"Shipping policy\",\"type\":\"shipping_policy\",\"url\":\"https://amber-street-trading.example/policies/shipping-policy\"}],\"totals\":[{\"amount\":14999,\"display_text\":\"Subtotal\",\"type\":\"subtotal\"},{\"amount\":14999,\"display_text\":\"Total\",\"type\":\"total\"}],\"ucp\":{\"capabilities\":{\"dev.ucp.shopping.cart\":[{\"version\":\"2026-04-08\"}],\"dev.ucp.shopping.discount\":[{\"version\":\"2026-04-08\"}]},\"status\":\"success\",\"version\":\"2026-04-08\"}}",
+   "seq": 23,
+   "surface": "ucp_rest",
+   "t_ms": 9079,
+   "text": null,
+   "tool": "create_cart",
+   "tool_call_id": "call-21",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "note",
+   "latency_ms": 2412,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 7435447,
+   "seq": 24,
+   "surface": null,
+   "t_ms": 11495,
+   "text": "I've created the cart. Before completing it, I'll read it back and check the line items and total.\n",
+   "tool": null,
+   "usage": {
+    "cached_prompt_tokens": 38656,
+    "completion_tokens": 64,
+    "prompt_tokens": 39168,
+    "total_tokens": 39232
+   }
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "id": "cart-908e81a3c8c9"
+   },
+   "call_id": "call-25",
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": null,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 7435447,
+   "seq": 25,
+   "surface": "ucp_rest",
+   "t_ms": 11495,
+   "text": null,
+   "tool": "get_cart",
+   "usage": null
+  },
+  {
+   "actor": "tool",
+   "arguments": null,
+   "error_code": null,
+   "is_error": false,
+   "kind": "tool_result",
+   "latency_ms": 1,
+   "model": null,
+   "redactions": [],
+   "result": "{\"continue_url\":\"https://amber-street-trading.example/cart/cart-908e81a3c8c9\",\"currency\":\"USD\",\"discounts\":{\"applied\":[],\"codes\":[]},\"id\":\"cart-908e81a3c8c9\",\"line_items\":[{\"id\":\"line-fbf1cac05203\",\"item\":{\"id\":\"705373042\",\"price\":14999,\"title\":\"Hot Sale Pure Cotton Gauze Air-conditioning Blanket Breathable Soft Throws Blankets High-end Skin-friendly Bedspread - bingmeng / queen-150x200cm (1m5x2m)\"},\"quantity\":1,\"totals\":[{\"amount\":14999,\"type\":\"subtotal\"},{\"amount\":14999,\"type\":\"total\"}]}],\"links\":[{\"title\":\"Privacy policy\",\"type\":\"privacy_policy\",\"url\":\"https://amber-street-trading.example/policies/privacy-policy\"},{\"title\":\"Terms of service\",\"type\":\"terms_of_service\",\"url\":\"https://amber-street-trading.example/policies/terms-of-service\"},{\"title\":\"Refund policy\",\"type\":\"refund_policy\",\"url\":\"https://amber-street-trading.example/policies/refund-policy\"},{\"title\":\"Shipping policy\",\"type\":\"shipping_policy\",\"url\":\"https://amber-street-trading.example/policies/shipping-policy\"}],\"totals\":[{\"amount\":14999,\"display_text\":\"Subtotal\",\"type\":\"subtotal\"},{\"amount\":14999,\"display_text\":\"Total\",\"type\":\"total\"}],\"ucp\":{\"capabilities\":{\"dev.ucp.shopping.cart\":[{\"version\":\"2026-04-08\"}],\"dev.ucp.shopping.discount\":[{\"version\":\"2026-04-08\"}]},\"status\":\"success\",\"version\":\"2026-04-08\"}}",
+   "seq": 27,
+   "surface": "ucp_rest",
+   "t_ms": 11497,
+   "text": null,
+   "tool": "get_cart",
+   "tool_call_id": "call-25",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "cost": {
+    "basis": "unpriced",
+    "gpu_ms": null,
+    "usd_micros": null
+   },
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "note",
+   "latency_ms": 2245,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 2070211562,
+   "seq": 31,
+   "surface": null,
+   "t_ms": 13747,
+   "text": "The cart has been confirmed: 1 Queen-size (150x200cm) Bingmeng blanket, $149.99. Standard shipping is 4–7 days, so it fits within the 8-day deadline. Since this journey ends at the cart, I'll call done with cart_ready.\n",
+   "tool": null,
+   "usage": {
+    "cached_prompt_tokens": 38656,
+    "completion_tokens": 206,
+    "prompt_tokens": 39613,
+    "total_tokens": 39819
+   }
+  },
+  {
+   "actor": "agent",
+   "arguments": {
+    "cart_id": "cart-908e81a3c8c9",
+    "message": "Your cart is ready: 1x Pure Cotton Gauze Blanket in \"bingmeng\", Queen size (150×200 cm / 60×80 in), $149.99. It's in stock and ships in 4–7 days on standard delivery, so it will arrive within your 8-day window.",
+    "status": "cart_ready"
+   },
+   "call_id": "call-32",
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "tool_call",
+   "latency_ms": null,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 2070211562,
+   "seq": 32,
+   "surface": null,
+   "t_ms": 13748,
+   "text": null,
+   "tool": "done",
+   "usage": null
+  },
+  {
+   "actor": "agent",
+   "arguments": null,
+   "error_code": null,
+   "finish_reason": "tool_calls",
+   "is_error": false,
+   "kind": "message",
+   "latency_ms": null,
+   "model": "qwen/qwen3.8-27b",
+   "redactions": [],
+   "result": null,
+   "seed": 2070211562,
+   "seq": 33,
+   "surface": null,
+   "t_ms": 13749,
+   "text": "Your cart is ready: 1x Pure Cotton Gauze Blanket in \"bingmeng\", Queen size (150×200 cm / 60×80 in), $149.99. It's in stock and ships in 4–7 days on standard delivery, so it will arrive within your 8-day window.",
+   "tool": null,
+   "usage": null
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "note": "Used only to try out the wording of the \"missing\" question. No task is shared with trial1.",
+ "trips": [
+  {
+   "episode_id": "ep-05635f13f6e1",
+   "task_id": "task-0868df3a782c",
+   "store_id": "ct-footwear-032",
+   "world_id": "env-7d1325535f53",
+   "opening": "Quick one: a pair of sandals under $35. Just pick one that works. It should be made of rubber. Regular delivery is fine by me.",
+   "hidden_needs": [
+    "I'm a size EU 35/36"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-08df3fed61fc",
+   "task_id": "task-ef8f6cd40762",
+   "store_id": "ct-footwear-025",
+   "world_id": "env-db6d6d0f9b12",
+   "opening": "I've narrowed it down to the ELISE Women's Black/Pink Running Shoes-5 UK and the Rusty Lopez Ladies Leather Loafer Shoes (Rachel). I'd like whichever is cheapest. Can you tell me which to buy?",
+   "hidden_needs": [
+    "I'd like to spend no more than $200"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-01fb87ffe497",
+   "task_id": "task-014f0e6b47f1",
+   "store_id": "ct-gifts-collectibles-023",
+   "world_id": "env-9186d3818f9b",
+   "opening": "Could you add the BIG Halloween Pumpkin Buckets, the Baby Number Balloon and the Wild Man Kids' Coordination Training Toy to one order, one of each? I'll collect it from the store.",
+   "hidden_needs": [
+    "I'd like to spend no more than $75"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-55b25fb694d7",
+   "task_id": "task-1f6209751dfc",
+   "store_id": "ct-gifts-collectibles-011",
+   "world_id": "env-ddfa59213880",
+   "opening": "I need some ideas for a banner. What would you suggest?",
+   "hidden_needs": [
+    "I'd like to spend no more than $20"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-afbdae36ebde",
+   "task_id": "task-e87d6a3320d7",
+   "store_id": "ct-automotive-parts-016",
+   "world_id": "env-ec347fbc698d",
+   "opening": "Help me decide between the SporTech Wire Starter Cable and the RAIDER 150 (carb type) CLUTCH/ THROTTLE CABLE OSAKI/MAKOTO. I'd like whichever is cheapest. Which is the one for me?",
+   "hidden_needs": [
+    "I'd like to spend no more than $20"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-7019e78aa40c",
+   "task_id": "task-bdd04286cae0",
+   "store_id": "ct-non-prescription-health-017",
+   "world_id": "env-0d259d47843b",
+   "opening": "I'm trying to choose between the Solimo Kids' Probiotic and the Solimo Probiotic. I'd like whichever is cheapest. Which one should I get?",
+   "hidden_needs": [
+    "I'd like to spend no more than $45"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-0c5522086ff6",
+   "task_id": "task-9c1b7c6e6daa",
+   "store_id": "ct-furniture-008",
+   "world_id": "env-36e5babbd629",
+   "opening": "I'm after a storage bench but I'm open to ideas. I'd rather collect it in store.",
+   "hidden_needs": [
+    "I'd like it in brown+brown"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-13e0c04649e9",
+   "task_id": "task-7a15728f3632",
+   "store_id": "ct-furniture-018",
+   "world_id": "env-af4ba3ccc67a",
+   "opening": "Could you help me pick a bar stool under $200 for a colleague who is retiring? I'd like to have it within 8 days, so regular delivery is fine by me.",
+   "hidden_needs": [
+    "I'd like it in gold leg"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-7d6c92f14781",
+   "task_id": "task-8c334e36affb",
+   "store_id": "ct-furniture-033",
+   "world_id": "env-2618a151db2f",
+   "opening": "Hi, can you help me find a sofa? Regular delivery is fine by me.",
+   "hidden_needs": [
+    "I'd like it in rice white",
+    "I'd like to spend no more than $550"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-112bf9013597",
+   "task_id": "task-a92821baca7c",
+   "store_id": "ct-arts-crafts-music-029",
+   "world_id": "env-28b2e4b27286",
+   "opening": "Could you help me pick a flute for a colleague who is retiring? I need it within 2 days, so I'd prefer express shipping.",
+   "hidden_needs": [
+    "I'd like to spend no more than $75"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-2f3abadfe3eb",
+   "task_id": "task-ef774f9488ee",
+   "store_id": "ct-food-non-alcohol-013",
+   "world_id": "env-7af250b74e0b",
+   "opening": "I've narrowed it down to the Whole Foods Market Blue Glass Bottle, the Vedaka Coconut Oil Bottle and the Kim Lan Soy Paste (590ml) - 3 Bottles. I'd like whichever is cheapest. Can you tell me which to buy? It has to reach me within 9 days, so the standard delivery option is fine.",
+   "hidden_needs": [
+    "I'd like to spend no more than $40 all in, with shipping"
+   ],
+   "group": "practice"
+  },
+  {
+   "episode_id": "ep-9bd1afe6da65",
+   "task_id": "task-d8e927755b4c",
+   "store_id": "ct-jewelry-watches-003",
+   "world_id": "env-d4002748f366",
+   "opening": "Can you show me a few options for an earring?",
+   "hidden_needs": [
+    "I'd like to spend no more than $150"
+   ],
+   "group": "practice"
+  }
+ ]
+}
